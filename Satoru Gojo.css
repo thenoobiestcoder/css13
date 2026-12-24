@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+ 
+body {font-family: "Playfair Display", serif;}
+ 
+.topbar {font-family: "Playfair Display", serif;}
+ 
+.navbar {font-family: "Playfair Display", serif;}
+
+@media screen and (min-width: 601px) { 
+body {
+background: url('https://www.bing.com/th/id/OGC.3d7a1c9af237c75794ce945fa23ca5ce?r=0&o=7&pid=1.7&rm=3&rurl=https%3a%2f%2fmedia1.tenor.com%2fm%2fBw-gxAGO7icAAAAd%2fgojo-geto-fish-scene.gif&ehk=Rj0BEXafCVf1H%2fiRNyMZLYDDkfzMuCKf4lmfjlFzHco%3d') center center fixed;
+background-size: 100%;
+color: #HEX; } }
+
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #HEX;#ffffff00}
+::-webkit-scrollbar-thumb {
+background: #HEX;#ffffff00 } 
+:root {
+scrollbar-color: #f5fffc #f5fffc !important;
+scrollbar-width: auto;}
+
+h1 {
+color: #HEX !important;
+font-size: 64px;
+text-align: center !important;}
+
+h2 {
+color: #HEX !important;
+font-size: 24px;}
+
+h3 {
+color: #HEX !important;
+font-size: 18px;}
+ 
+a:link,
+a:visited {
+color: #HEX !important;
+background: none !important; }
+.container.main {
+background: rgba(201, 232, 235, 0.1);
+border: none;
+box-shadow: none;
+border-radius: 5px; }
+.col-md-9 {
+background: none; }  
+div#commentBox {
+background: #HEX;#ffffff00 !important;
+border: none !important;
+border-radius: 0px !important;
+color: #HEX !important;}
+	
+.comment {     
+background: #HEX;#ffffff !important;
+border: none !important;
+border-bottom: none !important;
+border-radius: 0px !important;
+color: #HEX;#ffffff !important;
+text-align: center !important;}
+.text-muted { 
+color: #HEX !important; }
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+display: none;}
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
+content: url('C:\Users\imaha\Downloads\resized-190x120.png'); }
